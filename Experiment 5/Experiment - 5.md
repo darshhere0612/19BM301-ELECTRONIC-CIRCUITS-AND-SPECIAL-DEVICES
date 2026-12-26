@@ -93,7 +93,8 @@ $$\%\ \text{error} = \frac{f_{theo}-f_{prac}}{f_{theo}}\times100 = \frac{94.8-90
 
 ## GRAPH:
 
-<img width="800" alt="Theoretical vs practical frequency" src="images/exp4_exp5_frequency.png" />
+<img width="702" height="532" alt="exp5" src="https://github.com/user-attachments/assets/689d75ae-e011-4c07-a49e-1633c05425b2" />
+
 
 The frequency falls as L<sub>2</sub> increases, as \(f_o \propto 1/\sqrt{L_{eq}}\) predicts.
 
@@ -111,5 +112,3 @@ The frequency of oscillations of Hartley oscillator for different values of C, L
 | 3 | 94.8 kHz (94 800 Hz) | 90.0 kHz (90 000 Hz) | 5.0 % |
 | 4 | 87.7 kHz (87 700 Hz) | 83.4 kHz (83 400 Hz) | 4.9 % |
 | 5 | 82.1 kHz (82 100 Hz) | 78.0 kHz (78 000 Hz) | 5.0 % |
-
-The practical frequencies are close to the theoretical values (within 5 %), so the Hartley oscillator frequency formula is verified.
