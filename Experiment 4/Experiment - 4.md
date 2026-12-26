@@ -106,7 +106,7 @@ All three trials are about 5 % below theory. This comes from transistor and stra
 
 ## GRAPH:
 
-<img width="800" alt="Theoretical vs practical frequency" src="images/exp4_exp5_frequency.png" />
+<img width="706" height="527" alt="exp4" src="https://github.com/user-attachments/assets/1c25a82f-43e6-42c2-8f00-b858a074070a" />
 
 The frequency falls as C<sub>2</sub> increases, as \(f_o \propto 1/\sqrt{C_{eq}}\) predicts.
 
@@ -125,5 +125,3 @@ The frequency of oscillations of Colpitts oscillator for different values of L, 
 | 330 | 277.1 kHz (277 100 Hz) | 263.2 kHz (263 200 Hz) | 5.0 % |
 | 470 | 255.6 kHz (255 600 Hz) | 242.8 kHz (242 800 Hz) | 5.0 % |
 | 570 | 246.2 kHz (246 200 Hz) | 233.9 kHz (233 900 Hz) | 5.0 % |
-
-The practical frequencies are close to the theoretical values (within 5 %), so the Colpitts oscillator frequency formula is verified.
