@@ -80,7 +80,8 @@ V<sub>DS</sub> = 3V
 
 ## GRAPH (plotted from observed readings):
 
-<img width="800" alt="JFET drain and transfer characteristics" src="images/exp3_jfet.png" />
+<img width="1650" height="675" alt="exp3_jfet" src="https://github.com/user-attachments/assets/84d472b9-0141-494a-a631-787720639363" />
+
 
 ## CALCULATION:
 
@@ -131,4 +132,3 @@ Thus the drain and transfer characteristics of the given JFET are drawn, the fol
 2. Trans conductance = 0.75 m mho (at V<sub>DS</sub> = 3 V)
 3. Amplification factor, μ = g<sub>m</sub>r<sub>d</sub> = 37.5
 4. Pinch off voltage = 6 V (V<sub>GS(off)</sub> = −6 V)
-5. I<sub>DSS</sub> = 6 mA
